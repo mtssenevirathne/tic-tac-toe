@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>Tic Tac Toe</h1>
+    <p class="subtitle">A little game of X and O ✨</p>
+
+    <div class="scoreboard">
+      <div class="score active" id="x-score">
+        <span>Player X</span>
+        <strong id="score-x">0</strong>
+      </div>
+      <div class="score" id="o-score">
+        <span>Player O</span>
+        <strong id="score-o">0</strong>
+      </div>
+    </div>
+
+    <h2 id="status">Player X's turn</h2>
+
+    <div class="board" id="board">
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </div>
+
+    <button class="restart" id="restart">Play Again</button>
+    <button class="reset" id="reset">Reset Scores</button>
+
+    </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
